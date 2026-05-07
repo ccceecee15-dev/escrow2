@@ -1,0 +1,325 @@
+Build a modern frontend-only web application prototype for an AI-powered Smart Contract Escrow Platform focused on real-estate escrow workflows.
+
+TECH STACK
+
+* React + Vite
+* Tailwind CSS
+* Framer Motion for animations
+* Lucide React icons
+* No backend
+* No authentication logic
+* Use mock JSON data only
+* Fully responsive
+* Clean component architecture
+
+DESIGN DIRECTION
+The UI should feel:
+
+* Premium
+* Futuristic but trustworthy
+* Calm and elegant
+* Enterprise-grade without looking corporate
+* Inspired by modern fintech + AI products
+
+VISUAL STYLE
+
+* Frosted glass / glassmorphism aesthetic
+* Soft pastel gradients
+* Layered translucent cards
+* Subtle blur backgrounds
+* Smooth hover animations
+* Soft shadows
+* Rounded corners (2xl+)
+* Minimal but expressive UI
+* Spacious layouts
+* Beautiful typography hierarchy
+
+COLOR PALETTE
+Use subtle pastel tones:
+
+* Lavender
+* Ice blue
+* Mint
+* Soft cyan
+* Pale pink accents
+* Very light dark-mode background
+
+Avoid:
+
+* Harsh neon
+* Pure black
+* Bright saturated colors
+* Generic SaaS dashboard look
+
+BACKGROUND STYLE
+Create a visually rich ambient background:
+
+* Gradient mesh
+* Soft glowing blobs
+* Blurred floating shapes
+* Animated subtle movement
+* Layer depth
+
+UX STYLE
+
+* Smooth transitions between screens
+* Microinteractions
+* Elegant empty states
+* Smart loading placeholders
+* Timeline visualizations
+* Status pills
+* Floating action buttons where appropriate
+
+APPLICATION CONCEPT
+This platform converts legal contracts into AI-powered smart escrow workflows.
+
+The POC flow:
+
+1. Seller uploads a real estate contract PDF
+2. AI extracts important fields
+3. System generates executable escrow rules
+4. Buyer funds escrow
+5. Inspector approves milestone
+6. Smart contract releases funds
+7. Blockchain audit trail is recorded
+
+IMPORTANT:
+This is ONLY a frontend prototype.
+Do not implement:
+
+* Real blockchain
+* Real authentication
+* APIs
+* File uploads
+* OCR
+* Actual AI
+
+Everything should be simulated with elegant mock interactions.
+
+SCREENS TO BUILD
+
+1. LOGIN / WELCOME SCREEN
+
+* Elegant hero section
+* Animated glass card login
+* Role selector:
+
+  * Developer/Seller
+  * Buyer
+  * Bank
+  * Auditor
+* Mock “wallet created” animation
+* Ambient animated background
+
+2. DASHBOARD
+   Modern executive dashboard with:
+
+* KPI cards
+* Contract status overview
+* Escrow balances
+* Pending approvals
+* Recent activity timeline
+* Smart charts
+* Contract table
+
+Use mock contracts with statuses:
+
+* Draft
+* Active
+* Funded
+* Awaiting Inspection
+* Released
+* Breached
+
+3. CONTRACT UPLOAD SCREEN
+   Beautiful upload experience:
+
+* Drag/drop upload area
+* Animated upload state
+* AI processing simulation
+* Contract preview card
+* Recent uploads sidebar
+
+4. AI EXTRACTION REVIEW SCREEN
+   This should be a standout feature.
+
+Layout:
+LEFT:
+
+* PDF preview mock
+
+RIGHT:
+Beautiful structured extraction panel:
+
+* Buyer name
+* Seller name
+* Property address
+* Escrow amount
+* Due date
+* SLA days
+* Penalty %
+
+Include:
+
+* AI confidence indicators
+* Editable extracted fields
+* Highlighted clause references
+* Animated “AI thinking” interaction
+* Approval CTA
+
+5. RULE ENGINE SCREEN
+   Show how clauses become executable logic.
+
+Display generated logic in elegant cards:
+Example:
+IF milestone_approved = TRUE
+THEN release escrow funds
+
+IF due_date exceeded
+THEN mark BREACH
+AND apply penalty
+
+Use:
+
+* Node-style flow visuals
+* Animated connection lines
+* Status indicators
+* Editable rule parameters
+* Timeline triggers
+
+This should feel intelligent and visually impressive.
+
+6. CONTRACT DETAIL SCREEN
+   Main lifecycle view.
+
+Sections:
+
+* Contract overview
+* Escrow status
+* Milestone progress
+* Timeline activity
+* Blockchain records
+* Rule status
+* Parties involved
+
+Include:
+
+* Elegant vertical lifecycle timeline
+* Floating status chips
+* Animated progress indicators
+* Blockchain transaction cards
+* IPFS hash mock records
+
+7. ESCROW FUNDING SCREEN
+   Display:
+
+* Escrow amount
+* Wallet addresses
+* Smart contract ID
+* Funding progress
+
+Include:
+
+* Animated fund transfer visualization
+* Glassmorphism transaction cards
+* “Funds Locked” success state
+* Blockchain confirmation animation
+
+8. INSPECTOR APPROVAL SCREEN
+   Inspector reviews milestone completion.
+
+Include:
+
+* Construction milestone cards
+* Progress photos mock gallery
+* Approval/rejection actions
+* Notes section
+* Completion percentages
+
+After approval:
+Show elegant transition to escrow release state.
+
+9. ESCROW RELEASE CONFIRMATION SCREEN
+   This is the emotional “success moment.”
+
+Show:
+
+* Funds released animation
+* Blockchain confirmation
+* Recipient wallet
+* Timestamp
+* Smart contract execution success
+
+Create a cinematic fintech feel.
+
+10. AUDIT TRAIL / BLOCKCHAIN SCREEN
+    Beautiful immutable history view.
+
+Include:
+
+* Timeline of all actions
+* Transaction hashes
+* Block numbers
+* Signature records
+* Escrow events
+
+Use:
+
+* Glass cards
+* Expandable timeline items
+* Subtle chain/network visualization
+
+COMPONENT REQUIREMENTS
+Create reusable components:
+
+* FrostedCard
+* StatusBadge
+* TimelineItem
+* WalletCard
+* ActivityFeed
+* ContractTable
+* AnimatedMetricCard
+* RuleNode
+* BlockchainRecord
+* MilestoneCard
+
+ANIMATION REQUIREMENTS
+Use Framer Motion extensively but tastefully:
+
+* Page transitions
+* Floating effects
+* Card hover depth
+* Animated gradients
+* Timeline reveal
+* Number counters
+* Success animations
+
+NAVIGATION
+Use a modern sidebar layout:
+
+* Minimal icons
+* Floating glass nav
+* Active route indicators
+* Smooth transitions
+
+PAGES SHOULD FEEL LIKE:
+A blend of:
+
+* Linear
+* Stripe
+* Vercel
+* Modern fintech dashboards
+* AI-native workflow tools
+
+FINAL DELIVERABLE
+Generate:
+
+* Full React frontend
+* Tailwind styling
+* Mock data
+* Responsive layouts
+* All screens connected via routing
+* Highly polished UI
+* Production-quality frontend structure
+
+Focus heavily on visual polish, UX quality, animation detail, and cohesive aesthetic consistency.
